@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "services": "Services",
+    "why": "Why us",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Professional Padel Coaches from Spain",
+    "title": "Bring World-Class Padel Coaching to Cyprus",
+    "subtitle": "Certified Spanish padel coaches available for private lessons, group clinics, and training camps across Cyprus.",
+    "cta": "Get in Touch",
+    "cta_secondary": "Our Services"
+  },
+  "why": {
+    "title": "Why Choose a Spanish Padel Coach?",
+    "subtitle": "Spain is the birthplace of padel and home to the world's best players and coaches.",
+    "items": [
+      {
+        "title": "Top-Level Certification",
+        "description": "All our coaches hold official Spanish federation certifications (FEP), the most rigorous in the world."
+      },
+      {
+        "title": "Elite Experience",
+        "description": "Years of experience coaching all levels, from beginners to competitive players."
+      },
+      {
+        "title": "Bilingual Coaching",
+        "description": "Sessions delivered in English and Spanish — no communication barriers."
+      },
+      {
+        "title": "Flexible Availability",
+        "description": "Available for short stays, seasonal contracts or full-time positions in Cyprus."
+      }
+    ]
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Tailored coaching programs for every level and format.",
+    "items": [
+      {
+        "title": "Private Lessons",
+        "description": "One-on-one sessions focused on your technique, tactics and physical conditioning."
+      },
+      {
+        "title": "Group Clinics",
+        "description": "Dynamic group sessions for clubs, schools or corporate events."
+      },
+      {
+        "title": "Training Camps",
+        "description": "Intensive multi-day programs for clubs looking to level up their players."
+      },
+      {
+        "title": "Club Residency",
+        "description": "Long-term coaching agreements with clubs and resorts in Cyprus."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Interested in bringing a Spanish padel coach to Cyprus? Send us a message and we'll get back to you within 24 hours.",
+    "name": "Full name",
+    "email": "Email address",
+    "message": "Tell us about your needs (club, location, number of players...)",
+    "submit": "Send Message",
+    "success": "Message sent! We'll be in touch soon.",
+    "error": "Something went wrong. Please try again."
+  },
+  "footer": {
+    "tagline": "Spanish Padel Coaches in Cyprus",
+    "rights": "All rights reserved."
+  }
+}

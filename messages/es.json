@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "services": "Servicios",
+    "why": "Por qué nosotros",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "badge": "Monitores de Pádel Profesionales de España",
+    "title": "Trae el Mejor Pádel a Chipre",
+    "subtitle": "Monitores españoles certificados disponibles para clases particulares, clínicas grupales y campus de entrenamiento en Chipre.",
+    "cta": "Contáctanos",
+    "cta_secondary": "Nuestros Servicios"
+  },
+  "why": {
+    "title": "¿Por qué elegir un monitor español?",
+    "subtitle": "España es la cuna del pádel y hogar de los mejores jugadores y entrenadores del mundo.",
+    "items": [
+      {
+        "title": "Certificación de Alto Nivel",
+        "description": "Todos nuestros monitores poseen titulaciones oficiales de la Federación Española de Pádel (FEP), las más exigentes del mundo."
+      },
+      {
+        "title": "Experiencia de Élite",
+        "description": "Años de experiencia entrenando a jugadores de todos los niveles, desde principiantes hasta competición."
+      },
+      {
+        "title": "Clases Bilingües",
+        "description": "Sesiones en inglés y español — sin barreras de comunicación con tus alumnos."
+      },
+      {
+        "title": "Disponibilidad Flexible",
+        "description": "Disponibles para estancias cortas, contratos de temporada o puestos fijos en Chipre."
+      }
+    ]
+  },
+  "services": {
+    "title": "Nuestros Servicios",
+    "subtitle": "Programas de entrenamiento adaptados a cada nivel y formato.",
+    "items": [
+      {
+        "title": "Clases Particulares",
+        "description": "Sesiones individuales centradas en tu técnica, táctica y preparación física."
+      },
+      {
+        "title": "Clínicas Grupales",
+        "description": "Sesiones dinámicas para clubes, colegios o eventos corporativos."
+      },
+      {
+        "title": "Campus de Entrenamiento",
+        "description": "Programas intensivos de varios días para clubes que quieren subir el nivel."
+      },
+      {
+        "title": "Residencia en Club",
+        "description": "Acuerdos de entrenamiento a largo plazo con clubes y resorts en Chipre."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "¿Interesado en traer un monitor de pádel español a Chipre? Envíanos un mensaje y te responderemos en menos de 24 horas.",
+    "name": "Nombre completo",
+    "email": "Correo electrónico",
+    "message": "Cuéntanos tus necesidades (club, ubicación, número de jugadores...)",
+    "submit": "Enviar Mensaje",
+    "success": "¡Mensaje enviado! Nos pondremos en contacto pronto.",
+    "error": "Algo salió mal. Por favor, inténtalo de nuevo."
+  },
+  "footer": {
+    "tagline": "Monitores Españoles de Pádel en Chipre",
+    "rights": "Todos los derechos reservados."
+  }
+}
